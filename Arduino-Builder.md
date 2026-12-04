@@ -27,6 +27,13 @@ By Build Week, your child downloads their programme onto a real Arduino, wires u
 **What your child will learn and build:** A confidence-boosting recap of Level 1, then two big new ideas. First, how computers count in binary (only 0s and 1s) and hexadecimal — your child will show numbers 0–15 on four LEDs. Then the star of the level: the Arduino itself. Your child tours its pins, and writes and simulates their very first Arduino programme — blinking a light.
 
 **Learning objectives — your child will learn to:**
+![The Arduino Uno R3 — the programmable brain of Level 2](https://raw.githubusercontent.com/shyakaster/codeimpact-curriculum/main/images/arduino-uno.jpg)
+
+*Photo: SparkFun Electronics, CC BY 2.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arduino_Uno_-_R3.jpg)*
+
+![Diagram of the Arduino Uno: USB port, reset button, microcontroller chip, digital pins, analog inputs and power pins](https://raw.githubusercontent.com/shyakaster/codeimpact-curriculum/main/images/arduino-pins.svg)
+
+![Infographic: four LEDs showing 13 in binary — 1101](https://raw.githubusercontent.com/shyakaster/codeimpact-curriculum/main/images/binary-leds.svg)
 
 - Name all the Level 1 components and recall how each is used
 - Rebuild familiar Level 1 circuits in TinkerCAD
@@ -41,6 +48,59 @@ By Build Week, your child downloads their programme onto a real Arduino, wires u
 - **Session 1 — Level 1 Recap:** component quiz, TinkerCAD rebuild challenges, and a preview of amazing Arduino projects.
 - **Session 2 — Binary & Hexadecimal: How Computers Count:** counting with only two "fingers", and an LED binary counter.
 - **Session 3 — Introduction to the Arduino:** the Scratch bridge activity, the anatomy of the Uno, and the first blink programme.
+
+
+### Knowledge Check
+
+*Source: Level 2 question banks, Days 1–3, plus Q4 written from this week's learning objectives.*
+
+**Q1. What is a microcontroller?**
+- A) A type of battery
+- B) A small programmable computer on a chip
+- C) A wire connector for circuits
+- D) A type of resistor
+
+<details><summary>Check your answer</summary>
+
+**Correct answer: B** — Correct! A microcontroller is a tiny computer on a single chip — it is the Arduino's brain, reading inputs, making decisions and controlling outputs.
+
+</details>
+
+**Q2. Which function runs FOREVER after the Arduino starts?**
+- A) setup()
+- B) loop()
+- C) main()
+- D) repeat()
+
+<details><summary>Check your answer</summary>
+
+**Correct answer: B** — That's right — setup() runs once when the Arduino wakes up, then loop() repeats forever, which is how your board keeps checking its inputs and responding.
+
+</details>
+
+**Q3. What does digitalWrite(13, HIGH) do?**
+- A) Sets pin 13 to 0V
+- B) Sets pin 13 to 5V (on)
+- C) Reads pin 13
+- D) Resets the Arduino
+
+<details><summary>Check your answer</summary>
+
+**Correct answer: B** — Well done! HIGH means the pin is switched on at 5 volts — that is what makes the LED on pin 13 light up.
+
+</details>
+
+**Q4. What is the binary number 1010 as an ordinary (decimal) number?**
+- A) 8
+- B) 10
+- C) 12
+- D) 1010
+
+<details><summary>Check your answer</summary>
+
+**Correct answer: B** — Great counting! Binary 1010 = 8 + 2 = 10. Each binary digit is worth double the one before it — 1, 2, 4, 8 — so just add up the columns that hold a 1.
+
+</details>
 
 ## Week 2 — Block Programming Fundamentals
 
@@ -63,11 +123,75 @@ By Build Week, your child downloads their programme onto a real Arduino, wires u
 - **Session 5 — Automated Traffic Lights & Breadboard Mastery:** the self-running traffic light, plus a pedestrian button that forces red.
 - **Session 6 — Inputs, Variables & the PIN Code System:** buttons as inputs, counting presses, and access granted or denied.
 
+
+### Knowledge Check
+
+*Source: Level 2 question banks, Days 1–4.*
+
+**Q1. What does digitalRead() return when a button connected with a pull-down resistor is NOT pressed?**
+- A) HIGH
+- B) LOW
+- C) 512
+- D) ERROR
+
+<details><summary>Check your answer</summary>
+
+**Correct answer: B** — Correct — with a pull-down resistor fitted, an unpressed button reads LOW (0 volts). Pressing the button connects the pin to 5V and it reads HIGH.
+
+</details>
+
+**Q2. Why is a pull-down resistor used with a pushbutton?**
+- A) To make the LED brighter
+- B) To prevent the input pin from floating at a random voltage
+- C) To slow down the button
+- D) To increase current
+
+<details><summary>Check your answer</summary>
+
+**Correct answer: B** — Exactly! Without a pull-down resistor the input pin “floats” and picks up random electrical noise. The resistor holds it firmly at 0V until the button is pressed.
+
+</details>
+
+**Q3. A for loop: for(int i=0; i<6; i++). How many times does it run?**
+- A) 5
+- B) 6
+- C) 7
+- D) 4
+
+<details><summary>Check your answer</summary>
+
+**Correct answer: B** — Well done — the loop starts at i = 0 and keeps going while i is less than 6, so it runs for i = 0, 1, 2, 3, 4, 5: six times in total.
+
+</details>
+
+**Q4. What does delay(1000) do in an Arduino sketch?**
+- A) Runs the programme 1000 times
+- B) Pauses the programme for 1 second
+- C) Speeds up the loop by 1000
+- D) Delays the upload
+
+<details><summary>Check your answer</summary>
+
+**Correct answer: B** — That's right — delay() counts in milliseconds, and 1000 milliseconds is exactly 1 second.
+
+</details>
+
 ## Week 3 — Sensors & Actuators: Sound, Motion & Temperature
 
 **What your child will learn and build:** Circuits that sense the world and act on it. Your child programmes the buzzer to play real musical notes, sirens and a three-key piano; moves a servo motor to exact angles; and meets two sensors — the PIR, which detects a person moving, and the TMP36, which measures temperature. By the end of the week they can build systems that react automatically: an intruder alarm, motion-activated lights, a thermometer and a temperature alarm. Then each team chooses its Build Week project and writes its plan.
 
 **Learning objectives — your child will learn to:**
+![A Tower Pro SG90 servo motor, which moves to precise angles](https://raw.githubusercontent.com/shyakaster/codeimpact-curriculum/main/images/servo-motor.jpg)
+
+*Photo: Suyash Dwivedi, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tower_Pro_SG90_micro_servo_motor.jpg)*
+
+![A PIR motion sensor module — it detects a person moving](https://raw.githubusercontent.com/shyakaster/codeimpact-curriculum/main/images/pir-sensor.jpg)
+
+*Photo: Lethalattraction, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:PIR-inexpensive.jpg)*
+
+![A TMP36 temperature sensor](https://raw.githubusercontent.com/shyakaster/codeimpact-curriculum/main/images/tmp36-temperature-sensor.jpg)
+
+*Photo: oomlout, CC BY-SA 2.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Temperature_Sensor_(TMP36).jpg)*
 
 - Generate sounds at chosen frequencies and durations, and link pitch to frequency
 - Create a police siren, sound effects and a tone piano, combining sound with lights
@@ -83,6 +207,59 @@ By Build Week, your child downloads their programme onto a real Arduino, wires u
 - **Session 7 — The Piezo Buzzer: Tones, Melodies & Sound Effects:** cricket sounds, a police siren with flashing lights, and a button piano.
 - **Session 8 — Servo Motors & PIR Motion Detection:** sweeping servos, button-controlled angles, and motion-triggered responses.
 - **Session 9 — Temperature Sensor, Project Briefing & Group Formation:** a live thermometer, temperature alarms, the mega-quiz, and project planning.
+
+
+### Knowledge Check
+
+*Source: Level 2 question banks, Days 5–6, plus Q4 written from this week's learning objectives.*
+
+**Q1. Higher frequency values produce:**
+- A) Lower pitch sounds
+- B) Higher pitch sounds
+- C) Louder sounds
+- D) Quieter sounds
+
+<details><summary>Check your answer</summary>
+
+**Correct answer: B** — Correct! Frequency is how fast the buzzer vibrates each second — more vibrations per second means a higher-pitched sound.
+
+</details>
+
+**Q2. What is the key difference between a servo motor and a regular DC motor?**
+- A) Servo motors spin faster
+- B) Servo motors move to a precise angle and hold it; DC motors spin freely
+- C) Servo motors use less power
+- D) Servo motors are louder
+
+<details><summary>Check your answer</summary>
+
+**Correct answer: B** — Spot on. A DC motor simply spins freely, but a servo is told an exact angle and holds its position there — perfect for doors, locks and robot arms.
+
+</details>
+
+**Q3. What does myServo.write(90) do?**
+- A) Rotates servo at 90 RPM
+- B) Moves servo to 90° (centre position)
+- C) Sets speed to 90%
+- D) Vibrates servo 90 times
+
+<details><summary>Check your answer</summary>
+
+**Correct answer: B** — Yes! write(90) parks the servo in the middle of its 0–180° range — the perfect starting position before you aim it anywhere else.
+
+</details>
+
+**Q4. How does a PIR sensor detect a person moving?**
+- A) It listens for footsteps
+- B) It senses changes in infrared heat from the person's body
+- C) It takes a photograph of the room
+- D) It measures how loud the room is
+
+<details><summary>Check your answer</summary>
+
+**Correct answer: B** — Exactly right! PIR stands for Passive Infrared — the sensor watches the invisible heat pattern in front of it, and when that pattern changes because someone moved, it triggers. That is how automatic lights and intruder alarms “see” you.
+
+</details>
 
 ## Week 4 — Build Week at the National ICT Innovation Hub
 
@@ -107,6 +284,62 @@ Each team selects one of these ten projects. Every project needs a working circu
 8. **Simple Thermometer** — real temperature, displayed live.
 9. **Temperature Alarm Circuit** — too hot or too cold, the circuit says so immediately.
 10. **Simple Weather Station** — hot, moderate or cold, shown at a glance.
+
+
+### Knowledge Check
+
+*Source: Level 2 question banks, Days 10–12.*
+
+**Q1. What is pseudocode?**
+- A) Broken code that doesn't compile
+- B) A secret coding language
+- C) Plain English descriptions of programme logic written before actual code
+- D) Code that runs on Python
+
+<details><summary>Check your answer</summary>
+
+**Correct answer: C** — Correct — pseudocode is your plan written in plain English before you touch real code. Planning first means fewer bugs and much less head-scratching during Build Week.
+
+</details>
+
+**Q2. What is the first thing to check when a circuit is not working?**
+- A) Rewrite all the code
+- B) Check all physical wire connections against the schematic
+- C) Buy new components
+- D) Change the power supply
+
+<details><summary>Check your answer</summary>
+
+**Correct answer: B** — That's the golden rule of debugging: check the physical connections first. Most “mystery faults” turn out to be a single loose wire.
+
+</details>
+
+**Q3. What are the five presentation evaluation criteria for the Build Week showcase?**
+- A) Speed, accuracy, creativity, cost, size
+- B) Circuit understanding, code explanation, live demo, real-world application, future vision
+- C) Neatness, complexity, originality, team size, time taken
+- D) Soldering, schematic, upload speed, sensor count, LED count
+
+<details><summary>Check your answer</summary>
+
+**Correct answer: B** — Well done — those five criteria are your presentation checklist. Cover all five at the showcase and you will shine.
+
+</details>
+
+**Q4. What should a good presentation dry run test?**
+- A) Only the live demo
+- B) Circuit explanation, code walkthrough, live demo, real-world application, and future vision — all five elements
+- C) Only the slides
+- D) Only the team introduction
+
+<details><summary>Check your answer</summary>
+
+**Correct answer: B** — Exactly — a good dry run rehearses everything: the circuit explanation, the code walkthrough, the live demo and your questions practice. It is how good presenters make the real day feel easy.
+
+</details>
+
+
+---
 
 ## How projects are judged
 

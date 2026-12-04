@@ -16,6 +16,9 @@ Every child follows the same three-level journey. Each level lasts **4 weeks, wi
 | Level 2 | [Arduino Builder](Arduino-Builder) | 10+ | Adding a programmable "brain" — the Arduino — and controlling circuits with code |
 | Level 3 | [Advanced Maker](Advanced-Maker) | 12+ | Real-world security and smart systems — displays, alarms, keypads and RFID card access |
 
+
+![Infographic: the Code Impact journey — Fundamentals (ages 8+), Arduino Builder (ages 10+), Advanced Maker (ages 12+)](https://raw.githubusercontent.com/shyakaster/codeimpact-curriculum/main/images/journey.svg)
+
 ### How your child progresses
 
 - **Fundamentals (Level 1)** is for complete beginners. No experience is needed — just curiosity. Your child learns how the electronic devices around them actually work, practises safely in a virtual circuit simulator (TinkerCAD), and then builds a real project with their own electronics kit during Build Week.

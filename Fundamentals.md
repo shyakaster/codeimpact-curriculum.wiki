@@ -30,7 +30,7 @@ Every learner receives an electronics kit (LEDs, switches, buzzers, resistors, m
 **Learning objectives — your child will learn to:**
 ![A 5 mm LED — the first component every learner connects](https://raw.githubusercontent.com/shyakaster/codeimpact-curriculum/main/images/led.jpg)
 
-*Photo: Mister rf, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LED_-_5mm_Green.jpg)*
+*Photo: oomlout, CC BY-SA 2.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:5mm_Red_LED.jpg)*
 
 - Take part confidently in online sessions using Google Meet
 - Discover what STEM is and the careers it opens up
@@ -110,11 +110,11 @@ Every learner receives an electronics kit (LEDs, switches, buzzers, resistors, m
 
 ![A digital multimeter, used to measure voltage, current and resistance](https://raw.githubusercontent.com/shyakaster/codeimpact-curriculum/main/images/multimeter.jpg)
 
-*Photo: Kshew12, CC BY-SA 3.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cen-Tech_Digital_Multimeter_(ii).jpg)*
+*Photo: Jacek Halicki, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2017_Cyfrowy_miernik_uniwersalny.jpg)*
 
 ![Electromagnetic buzzers — the + terminal is marked on top](https://raw.githubusercontent.com/shyakaster/codeimpact-curriculum/main/images/buzzer.jpg)
 
-*Photo: jdx, CC BY-SA 3.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Electromagnetic_buzzer_01.jpg)*
+*Photo: rafacouto, CC BY-SA 2.0, via [Flickr](https://www.flickr.com/photos/47379913@N00/16999168596)*
 
 - Build multi-LED circuits where each light is controlled independently
 - Combine push buttons and slide switches in one circuit
@@ -279,11 +279,11 @@ Every learner receives an electronics kit (LEDs, switches, buzzers, resistors, m
 
 ![Small DC toy motors, like the ones in the kit](https://raw.githubusercontent.com/shyakaster/codeimpact-curriculum/main/images/dc-motor.jpg)
 
-*Photo: Auledas, CC BY-SA 3.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:4_petits_motors_CC.jpg)*
+*Photo: SparkFun Electronics, CC BY 2.0, via [Flickr](https://www.flickr.com/photos/41898857@N04/9300794439)*
 
 ![Vibration motors — the same idea that makes a phone buzz](https://raw.githubusercontent.com/shyakaster/codeimpact-curriculum/main/images/vibrating-motor.jpg)
 
-*Photo: Tiia Monto, CC BY-SA 3.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vibration_motors.jpg)*
+*Photo: arduinolabs, CC BY 2.0, via [Flickr](https://www.flickr.com/photos/61232388@N02/6127703112)*
 
 ## The Build Week projects
 

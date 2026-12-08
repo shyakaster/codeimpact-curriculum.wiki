@@ -29,11 +29,11 @@ The level has three big themes: **advanced displays** (7-segment counters, shift
 **Learning objectives — your child will learn to:**
 ![A 7-segment display lit up on a breadboard](https://raw.githubusercontent.com/shyakaster/codeimpact-curriculum/main/images/7-segment-display.jpg)
 
-*Photo: RetroEditor, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LED_7_Segment_Display.jpg)*
+*Photo: RetroEditor, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LED-7-Segment-Display.jpg)*
 
 ![A 74HC595 shift register chip — 8 outputs from 3 pins](https://raw.githubusercontent.com/shyakaster/codeimpact-curriculum/main/images/shift-register.jpg)
 
-*Photo: Towel401, public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:74HC595.jpg)*
+*Photo: oomlout, CC BY-SA 2.0, via [Flickr](https://www.flickr.com/photos/33504192@N00/3632082991)*
 
 ![An 8x8 LED matrix module](https://raw.githubusercontent.com/shyakaster/codeimpact-curriculum/main/images/rgb-led-matrix.jpg)
 
@@ -116,11 +116,11 @@ The level has three big themes: **advanced displays** (7-segment counters, shift
 
 ![A mini laser diode module, used for the trip wire alarm](https://raw.githubusercontent.com/shyakaster/codeimpact-curriculum/main/images/laser-module.jpg)
 
-*Photo: Suyash Dwivedi, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:5mW_Mini_Laser_Diode_Module_01.jpg)*
+*Photo: Robert Howie, CC BY-SA 2.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Laser_Diode_Module.jpg)*
 
 ![An LDR light sensor — it detects the laser beam breaking](https://raw.githubusercontent.com/shyakaster/codeimpact-curriculum/main/images/ldr-light-sensor.jpg)
 
-*Photo: Nevit Dilmen, CC BY-SA 3.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LDR_1480405_6_7_HDR_Enhancer_1.jpg)*
+*Photo: Suyash Dwivedi, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:25mm_light-dependent_resistor_(LDR)_(1).jpg)*
 
 - Explain how a PIR sensor detects a moving person's heat signature
 - Tune a PIR sensor's sensitivity and timing
@@ -199,7 +199,7 @@ The level has three big themes: **advanced displays** (7-segment counters, shift
 
 ![An RFID-RC522 reader module — tap a card to check who it is](https://raw.githubusercontent.com/shyakaster/codeimpact-curriculum/main/images/rfid-reader.jpg)
 
-*Photo: Giacomo Alessandroni, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:RFID-RC522_photo.jpg)*
+*Photo: JrawX, CC0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:RFID-RC522.jpg)*
 
 - Explain how a keypad's rows and columns detect which key was pressed
 - Use the Keypad library to build a password entry system with masked entry on a screen

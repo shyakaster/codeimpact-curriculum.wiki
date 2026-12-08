@@ -187,7 +187,7 @@ By Build Week, your child downloads their programme onto a real Arduino, wires u
 
 ![A PIR motion sensor module — it detects a person moving](https://raw.githubusercontent.com/shyakaster/codeimpact-curriculum/main/images/pir-sensor.jpg)
 
-*Photo: Lethalattraction, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:PIR-inexpensive.jpg)*
+*Photo: Sjilla, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:PIR_motion_sensor_for_Arduino_oblique_view.jpg)*
 
 ![A TMP36 temperature sensor](https://raw.githubusercontent.com/shyakaster/codeimpact-curriculum/main/images/tmp36-temperature-sensor.jpg)
 

@@ -346,3 +346,17 @@ Each team selects one of these ten projects. Every project needs a working circu
 Showcase assessment covers five criteria, including explaining the code in plain English and demonstrating the project live — see the [Project Rubrics](Rubrics) page.
 
 **Next step:** [Level 3 — Advanced Maker](Advanced-Maker), where your child builds genuine security and smart systems.
+
+---
+
+## Try it — Count to 31 on One Hand
+
+Here is a party trick that is really a Level 2 lesson. Hold up one hand, fingers stretched out. Each finger is one binary digit: finger down = 0, finger up = 1. Your thumb is worth 1, then 2, 4, 8 and 16. By choosing which fingers are up, one hand can show **every number from 0 to 31** — try 13 (16's neighbour: 8 + 4 + 1) and then 27.
+
+Then take it one step further, the way a programmer would. On paper, plan an **automatic night light** in plain-English pseudocode:
+
+- What is the input? (a light sensor reading)
+- What is the decision? (IF the reading is below your chosen level…)
+- What is the output? (…THEN switch the LED on, ELSE switch it off)
+
+That input → decision → output pattern is exactly how the PIR alarms and temperature alerts in this level work — and if you have a free TinkerCAD account, you can build and simulate the real thing.

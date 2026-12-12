@@ -344,3 +344,15 @@ Each team selects one of these eight projects (all adapted from the *Arduino Pro
 ## How projects are judged
 
 Advanced Maker presentations are assessed on six criteria — including how reliable the system is across repeated tests, and whether your child can spot a weakness in their own security system and propose a fix. See the [Project Rubrics](Rubrics) page for the full scoring guide.
+
+---
+
+## Try it — The Home Security Audit
+
+Advanced Maker is about real systems, so try designing one on paper. Walk around your home (with a parent's permission) and list its entry points — doors, windows, the gate. For each one, decide which sensor from this level fits best, and why:
+
+- **PIR motion sensor** — spots a person moving in a room or corridor
+- **Ultrasonic sensor** — watches a gap or driveway and measures how close something gets
+- **Laser trip wire** — guards one straight line, like a doorway or a path
+
+Then finish with the dual-factor challenge: design, on paper, a locker that opens only with **a card AND a code**. Draw the parts (reader, keypad, servo lock), and write down what the system should do on a wrong card, a wrong code, and three wrong codes in a row. That is a genuine Level 3 design task — bring your plan to your next session.

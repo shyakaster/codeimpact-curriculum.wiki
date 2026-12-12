@@ -360,3 +360,16 @@ Each team is assigned one of these nine projects:
 At the showcase, we ask four things of every learner — see the [Project Rubrics](Rubrics) page for the full scoring guide.
 
 **Next step:** [Level 2 — Arduino Builder](Arduino-Builder), where your child's circuits gain a programmable brain.
+
+---
+
+## Try it — The Home Circuit Hunt
+
+You don't need your kit for this one — your home is full of Level 1 electronics. Hunt around the house and find:
+
+- **One latching switch** — it clicks and stays on or off (a wall light switch is perfect)
+- **One momentary switch** — it only works while you hold it (a doorbell button, or the keys on a remote control)
+- **One buzzer** — something that beeps on purpose (a microwave finishing, a washing machine, a phone alarm)
+- **One motor** — something that spins or vibrates (a fan, a blender, a phone on vibrate)
+
+For each one, write down what it does and what type it is. Then finish with a drawing challenge: sketch the circuit inside a torch — battery, switch and bulb (or LED) in one loop. If you can explain why all three parts must be connected in a circle for the torch to light, you are thinking like an engineer already.

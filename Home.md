@@ -37,6 +37,13 @@ We don't just check that a project switches on. At each level's showcase, learne
 - **Build Week showcase** — families are invited to the final day of each level to watch the project presentations and the certificate ceremony.
 - **This guide** — every session, objective and project in each level is set out on the level pages linked above, so you always know what your child is learning and what is coming next.
 
+## Exam coaching — IGCSE & O Level Computer Science
+
+For older students, Code Impact also offers **exam coaching in Cambridge Computer Science** — IGCSE (0478) and O Level (2210). Coaching is one-to-one or in a small group, online, and it is built around your child's real exam: we start with a diagnostic paper, grade every topic red, amber or green, then work weakest-first with past-paper questions marked against the official mark schemes, so your child practises in the exact style their examiner will use.
+
+- See what the coaching covers: [IGCSE & O Level Computer Science](IGCSE-Computer-Science)
+- Try the free practice questions: [IGCSE Practice Quizzes](IGCSE-Practice-Quizzes)
+
 ## Questions?
 
 Message us any time on the Code Impact business WhatsApp: **+256 747 785 964**.

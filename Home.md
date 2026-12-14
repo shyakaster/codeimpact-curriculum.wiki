@@ -1,3 +1,5 @@
+<img src="logo-lockup.svg" alt="Code Impact" width="300">
+
 # Welcome to the Code Impact Curriculum
 
 **Empowering Young Minds Through Technology**
